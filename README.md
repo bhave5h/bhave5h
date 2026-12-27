@@ -1,73 +1,79 @@
-<h1 align="center"> Hi 👋🏻, I'm  Bhavesh Chawre </h1>
+<!-- Profile README for github.com/bhave5h -->
 
-<div>
+<h1 align="center">Hey, I'm Bhavesh Chawre 👋🏻</h1>
 
-<h2> About Me 🗣️</h2>
+<p align="center">
+  <strong>Design Engineer · Frontend Developer · Graphic Designer</strong>
+</p>
+
+<p align="center">
+  I blend design thinking with frontend engineering to build thoughtful, interactive digital experiences.
+</p>
+
+<p align="center">
+  <a href="mailto:bhaveshchawre1@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/bhavesh-chawre/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/bhavesh.de5ign/">Instagram</a> ·
+  <a href="https://www.threads.com/@bhavesh.de5ign">Threads</a> ·
+  <a href="https://x.com/BH4VE5H">X</a>
+</p>
+
+
+---
+
+## About Me
+
+I'm a **B.Tech graduate in Artificial Intelligence** from G.H. Raisoni, working at the intersection of design and frontend engineering.
+
+I enjoy taking ideas from a blank canvas to a working product — shaping the interface, building the experience, adding thoughtful interactions, and shipping it to the web.
+
+- 🎨 Freelancing across **graphic design, visual identity, and frontend development**.
+- 💻 Building with **React, Next.js, TypeScript, and Tailwind CSS**.
+- ✨ Interested in creative development, motion-led interfaces, and AI-powered products.
+- 🧩 Enjoy turning complex ideas into clean, practical, and usable experiences.
+- 🌱 Always learning, building, and contributing to open source.
+- 🤝 Open to remote opportunities, freelance projects, and collaborations.
+
+## Tech Stack & Tools
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,tailwind,html,css,js,ts" alt="Next.js, Tailwind CSS, HTML, CSS, JavaScript, TypeScript, React,  vite and Bootstrap" />
+</p>
+
+### Backend & Data
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,flask,django,supabase,php,mysql" alt="Python, Flask, Django, Supabase, PHP and MySQL" />
+</p>
+
+### Design & Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,git,github,vscode,vercel" alt="Figma, Photoshop, Illustrator, Git, GitHub, VS Code and Vercel" />
+</p>
+
+<p>
+  <strong>Also working with:</strong> Framer Motion, GSAP, shadcn/ui, Canva, and Adobe Creative Cloud.
+</p>
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhave5h&show_icons=true&hide_border=true&theme=transparent" alt="Bhavesh's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhave5h&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bhave5h&hide_border=true&theme=transparent" alt="Bhavesh's GitHub contribution streak" />
+</p>
+
+---
+
 <img align="right" src="https://github.com/bhave5h/bhave5h/blob/dbefaea814cf595f2bf931063746f38e0e8a19fb/content/g.gif" width="30%" />
 
 
-### Hello 👋🏻
-- I’m **Bhavesh Chawre**, a final-year Ai b.tech student. <br>
-- Passionate frontend developer from India. <br>
-- Currently im learning React and creative development <br>
-- My goal is to create aesthetic, Practical, and Impactful solutions.     
-
-</div>
-<br>
-
-###   ♡
-
-<br>
-
-#
-
-<h2> 👨🏻‍💻 Skills and Tools</h2>  
-
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,jquery,bootstrap,php,mysql,tailwind,vite,vscode,sublime)](https://skillicons.dev)
-
-<hr>
-
-<h2>🤍 Socilas </h2> 
-
-
-<a href="bhaveshchawre1@gmail.com" target="_blank"> 
-<img src="https://www.readmecodegen.com/api/social-icon?name=envelope&size=50&color=%23374151"/>
-</a> 
-
-<a href="https://www.linkedin.com/in/bhavesh-chawre/" target="_blank"> 
-<img src="https://www.readmecodegen.com/api/social-icon?name=linkedin&size=52&color=%233b82f6"/>
-</a> 
-
-<a href="https://www.instagram.com/bhaavesssh/" target="_blank"> 
-<img src="https://www.readmecodegen.com/api/social-icon?name=instagram&size=52"/>
-</a>
-
-<a href="https://www.youtube.com/channel/UCOIqxyFw-qowC2TNqZbW8rg" target="_blank"> 
-<img src="https://www.readmecodegen.com/api/social-icon?name=youtube&size=53"/>
-</a> 
-
-<a href="https://in.pinterest.com/bha4ve5h/" target="_blank"> 
-<img src="https://www.readmecodegen.com/api/social-icon?name=pinterest&size=49"/>
-</a> 
-
-<a href="https://t.me/Bhave5h" target="_blank"> 
-<img src="https://www.readmecodegen.com/api/social-icon?name=telegram&size=49"/>
-</a> 
-
-
-<!-- <hr>
-
-<h2> 💻 My Projects </h2>
-<div align="Center">
- 
-| Website | Website | website |
-| ------------- | ------------- | ------------- |
-| <img src="https://i.pinimg.com/736x/ba/1d/83/ba1d8379bf219c3894e24ef3d044cf86.jpg" /> <h3>project1</h3> <a>https://www.youtube.com/</a> <p> about this Project </p> | <img src="https://i.pinimg.com/736x/ba/1d/83/ba1d8379bf219c3894e24ef3d044cf86.jpg"/>  <h3>project1</h3> <a>https://www.youtube.com/</a> <p> about this Project </p> | <img src="https://i.pinimg.com/736x/ba/1d/83/ba1d8379bf219c3894e24ef3d044cf86.jpg"/>  <h3>project1</h3> <a>https://www.youtube.com/</a> <p> about this Project </p> |
-
-</div>  -->
-
-<br>
-<br>
-<br>
-
-
+<p align="center">
+  <em>Design with intent. Build with curiosity. Keep making things.</em>
+</p>
